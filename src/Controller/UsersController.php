@@ -20,8 +20,9 @@ class UsersController extends AppController
     public function initialize(): void
     {
         parent::initialize();
-
-        $this->Authentication->allowUnauthenticated(['login']);
+        $this->loadComponent('Authentication');
+        debug($this->Authentication);
+        $this->Authentication->allowUnauthenticated(['login', 'add']);
     }
 
     /**

@@ -24,8 +24,8 @@ class UsersFixture extends TestFixture
                 'password' => 'Lorem ipsum dolor sit amet',
                 'email' => 'Lorem ipsum dolor sit amet',
                 'role' => 'Lorem ipsum dolor sit amet',
-                'created' => '2025-03-06 01:49:59',
-                'modified' => '2025-03-06 01:49:59',
+                'created' => '2025-03-06 02:31:18',
+                'modified' => '2025-03-06 02:31:18',
             ],
         ];
         parent::init();
